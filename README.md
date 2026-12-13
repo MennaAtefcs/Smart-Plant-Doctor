@@ -21,7 +21,7 @@ Project Information
 
 Project Website
 
-"Visit Smart Plant Doctor: https://plant-doctor-ddc6efd7.base44.app/diagnose
+"Visit Smart Plant Doctor: https://green-doctor-hub.base44.app
 
 Project Team
 
